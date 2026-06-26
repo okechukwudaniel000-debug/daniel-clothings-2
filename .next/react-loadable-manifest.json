@@ -1,0 +1,56 @@
+{
+  "app\\page.tsx -> @/components/AboutSection": {
+    "id": 3108,
+    "files": [
+      "static/chunks/108.2608d618029e41f7.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/CollectionsSection": {
+    "id": 1182,
+    "files": [
+      "static/chunks/182.0c478bfcabb2b8cd.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/ContactSection": {
+    "id": 4454,
+    "files": [
+      "static/chunks/408.43498c7f106164f0.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/FeaturesSection": {
+    "id": 7571,
+    "files": [
+      "static/chunks/571.23d5dd5e7818d5db.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/Footer": {
+    "id": 2674,
+    "files": [
+      "static/chunks/674.b0f6b363b7d45a7f.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/ReviewsSection": {
+    "id": 4925,
+    "files": [
+      "static/chunks/925.4481fe3a4037633a.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/ShowcaseSection": {
+    "id": 9306,
+    "files": [
+      "static/chunks/306.f7914fbbdcebd686.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/StorySection": {
+    "id": 2497,
+    "files": [
+      "static/chunks/497.bd40c8bafde204f3.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/TrustIndicators": {
+    "id": 35,
+    "files": [
+      "static/chunks/35.cdea5eaef61a048a.js"
+    ]
+  }
+}

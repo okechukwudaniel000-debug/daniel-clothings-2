@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 8 8 8;
+  --color-surface: 17 17 17;
+  --color-text: 255 255 255;
+}
+
+[data-theme="light"] {
+  --color-bg: 255 255 255;
+  --color-surface: 247 247 247;
+  --color-text: 17 17 17;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D4AF37 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #D4AF37, #F5D67B);
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text));
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+::selection {
+  background-color: #D4AF37;
+  color: #080808;
+}
+
+:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl bg-white/5 border border-gold/30;
+  }
+
+  [data-theme="light"] .glass {
+    @apply bg-black/5 border-gold/40;
+  }
+
+  .gold-text {
+    @apply bg-gradient-to-r from-gold-light via-gold to-gold-light bg-clip-text text-transparent;
+  }
+
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(212, 175, 55, 0.04) 0%,
+      rgba(212, 175, 55, 0.16) 20%,
+      rgba(212, 175, 55, 0.04) 40%,
+      rgba(212, 175, 55, 0.04) 100%
+    );
+    background-size: 1400px 100%;
+    @apply animate-shimmer;
+  }
+
+  .shine-card {
+    position: relative;
+    overflow: hidden;
+  }
+  .shine-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(245, 214, 123, 0.18) 50%,
+      transparent 100%
+    );
+    transform: skewX(-20deg);
+    transition: left 0.9s ease;
+  }
+  .shine-card:hover::after {
+    left: 150%;
+  }
+
+  .section-eyebrow {
+    @apply font-crest text-[11px] tracking-crest text-gold uppercase;
+  }
+}
